@@ -1,0 +1,11 @@
+jupyter>=1.0
+matplotlib>=3.7
+numpy>=1.23,<2.0
+pandas>=1.5
+scikit-learn>=1.0
+xgboost>=1.7
+
+# Dependencias opcionales para el tablero interactivo de análisis de errores
+erroranalysis==0.4.4
+interpret-community==0.29.0
+raiwidgets==0.27.0

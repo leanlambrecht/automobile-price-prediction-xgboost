@@ -1,0 +1,8 @@
+parameter,values
+learning_rate,0.03 | 0.05 | 0.07
+max_depth,3 | 7 | 9 | 20
+reg_alpha,0 | 0.5 | 1
+n_estimators,350 | 400 | 450 | 10000
+subsample,0.6 | 0.8 | 1.0
+cross_validation,2 folds
+scoring,neg_mean_absolute_error

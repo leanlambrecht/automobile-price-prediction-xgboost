@@ -1,0 +1,4 @@
+model,mae,mse,r2,context
+xgboost_baseline,1809.728,6712593.027,0.880,validation_set
+xgboost_tuned,1472.955,4366779.377,0.919,validation_set
+power_bi_error_analysis,1460.1767,,,exported_error_analysis_dataset
